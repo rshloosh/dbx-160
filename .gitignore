@@ -1,0 +1,28 @@
+# Build artifacts
+dBX-160/Builds/MacOSX/build/
+dBX-160/Builds/MacOSX/build_backup/
+*.o
+*.a
+*.dylib
+
+# Xcode
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+DerivedData/
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
